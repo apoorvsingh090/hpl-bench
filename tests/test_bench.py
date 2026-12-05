@@ -55,6 +55,19 @@ def test_score_item_mcq_exact_via_index():
     assert evaluate.score_item(item, "gamma")["exact"] == 0
 
 
+def test_score_item_mcq_enumeration_prefix_on_text():
+    item = {"track": "padh", "answer": "beta", "choices": ["alpha", "beta"]}
+    assert evaluate.score_item(item, "2. beta")["exact"] == 1
+    assert evaluate.score_item(item, "(b) beta")["exact"] == 1
+    assert evaluate.score_item(item, "1. alpha")["exact"] == 0
+    assert evaluate.score_item(item, "beta")["exact"] == 1
+
+
+def test_score_item_strips_echoed_answer_label():
+    item = {"track": "grounded", "answer": "beta", "choices": ["alpha", "beta"]}
+    assert evaluate.score_item(item, "उत्तर: 2. beta")["exact"] == 1
+
+
 def test_score_item_accepts_alternate_answers():
     item = {"track": "padh", "answer": "alpha",
             "acceptable_answers": ["अल्फ़ा"]}
