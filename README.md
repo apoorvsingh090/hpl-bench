@@ -15,6 +15,15 @@ triple scoring, no passages, no writing, no Hinglish/register, no grounding.
 HPL-Bench instead tests whether a model can **read like a Class 8–12 student
 and write like a competent adult** in Hindi.
 
+**Indic Bench family** — same harness design (stdlib-only scorer/validator),
+rebuilt per language:
+
+| Bench | Language | Focus |
+|---|---|---|
+| [HPL-Bench](https://github.com/apoorvsingh090/hpl-bench) (this repo) | Hindi | पठन-बोध, व्याकरण, सार/लेखन, registers |
+| [TPL-Bench](https://github.com/apoorvsingh090/tamil-bench) | Tamil | வேற்றுமை cases, செந்தமிழ்/பேச்சு registers, Tanglish |
+| [SPL-Bench](https://github.com/apoorvsingh090/sanskrit-bench) | Sanskrit | sandhi, samasa, vibhakti, lipyantara |
+
 ## Tracks (v0.1.1 seed: 50 items, target: 3000)
 
 | track | Hindi name | what it tests | scoring |
