@@ -1,4 +1,4 @@
-"""Shared harness helpers for TPL-Bench (stdlib only).
+"""Shared harness helpers for HPL-Bench (stdlib only).
 
 One source of truth for text normalization, tokenization, JSONL loading and
 HTTP chat transport with retry/backoff. Language-specific values (strip
